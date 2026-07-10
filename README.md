@@ -51,7 +51,7 @@ I create generative art under the name <a href="https://www.instagram.com/tntwnt
     <li>Mahsa Mitcheff*, Afzal Hossain*, <strong>Samuel Webster*</strong> et al.</li>
     <li>Oral and poster presentations at the 2025 IEEE International Joint Conference on Biometrics (IJCB) in Osaka, Japan</li>
     <li>Website: <a href="https://livdet-iris.org/2025/">Competition Site</a></li>
-    <li>Paper: <a href="https://ieeexplore.ieee.org/document/11411553">IEEE Xplore</a> or <a href="https://arxiv.org/abs/2505.02176">arXiv</a></li>
+    <li>Paper: <a href="https://ieeexplore.ieee.org/document/11411572">IEEE Xplore</a></li>
     <li>Code: <a href="https://github.com/CVRL/livdet-iris-2025">GitHub Repo</a></li>
     <li>Dataset: <a href="https://cvrl.nd.edu/projects/data/#nd-livdet-iris-2025-task2-dataset">Notre Dame Computer Vision Research Laboratory Site</a></li>
   </ul>

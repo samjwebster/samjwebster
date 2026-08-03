@@ -18,6 +18,18 @@ I create generative art under the name <a href="https://www.instagram.com/tntwnt
 <h3>Published Works</h3>
 
 2026
+
+<details>
+  <summary>What's Old is New Again: Classical Dimensionality Reduction for Efficient Saliency-Guided Biometric Attack Detection</summary>
+
+  <ul>
+    <li><strong>Samuel Webster</strong> and Walter Scheirer</li>
+    <li>2026 IEEE International Joint Conference on Biometrics (IJCB) in Rome, Italy</li>
+    <li>Paper: <a href="https://ieeexplore.ieee.org/">IEEE Xplore (Coming Soon)</a> or <a href="https://arxiv.org/abs/2606.13528">arXiv</a> </li>
+    <li>Code: <a href="https://github.com/samjwebster/DimReductForSGT">GitHub Repo</a></li>
+  </ul>
+</details>
+
 <details>
   <summary>Psychophysically-Guided Training for Fingerprint Presentation Attack Detection</summary>
 

@@ -82,9 +82,9 @@ I create algorithmic art under the name <a href="https://www.instagram.com/tntwn
   </ul>
 </details>
 
-<h3>Generative Art</h3>
+<h3>Algorithmic Art</h3>
 
-I love writing algorithms that produce infinite, randomly variant works of generative art. 
+I am passionate about writing algorithms that produce infinite, randomly variant works of art. 
 
 I post regularly on my <a href="https://www.instagram.com/tntwntythr/">Instagram</a>. You can also view/interact with a selection of my work <a href="https://samjwebster.github.io/pages/genart.html">on my website</a>.
 

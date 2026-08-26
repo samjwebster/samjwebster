@@ -13,7 +13,7 @@ I am a **PhD student at Notre Dame**, studying Computer Science 📚
 
 My published works explore topics in **human perception-informed training**, **biometrics**, **computer vision**, and **AI/ML** 📄
 
-I create generative art under the name <a href="https://www.instagram.com/tntwntythr/" target="_blank">ten twentythree</a> 🎨
+I create algorithmic art under the name <a href="https://www.instagram.com/tntwntythr/" target="_blank">ten twentythree</a> 🎨
 
 <h3>Published Works</h3>
 

@@ -1,7 +1,7 @@
 <h2 align="center">Sam Webster</h2>
 
 <p align="center">
-  <a href="https://samjwebster.github.io/">Website</a> •
+  <a href="https://samjwebster.com/">Website</a> •
   <a href="https://www.linkedin.com/in/samjwebster/">LinkedIn</a> •
   <a href="https://scholar.google.com/citations?user=TJohAfIAAAAJ">Google Scholar</a> •
   <a href="https://www.instagram.com/tntwntythr/">Instagram</a>

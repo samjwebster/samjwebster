@@ -86,8 +86,4 @@ I create algorithmic art under the name <a href="https://www.instagram.com/tntwn
 
 I am passionate about writing algorithms that produce infinite, randomly variant works of art. 
 
-I post regularly on my <a href="https://www.instagram.com/tntwntythr/">Instagram</a>. You can also view/interact with a selection of my work <a href="https://samjwebster.github.io/pages/genart.html">on my website</a>.
-
-This is a **strictly hand-coded process** -- no AI is used in the production of my work!
-
-I write generative art using p5.js, a JavaScript creative coding library. In April 2026, I purchased a pen plotter, which I use to draw my algorithmically-generated works in physical mediums.
+I post regularly on my <a href="https://www.instagram.com/tntwntythr/">Instagram</a>. You can also view/interact with a selection of my work <a href="https://samjwebster.com/?filter=art">on my website</a>.
